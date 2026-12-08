@@ -10,8 +10,6 @@ RUN R -e "install.packages(c( \
       'tidyr', \
       'stringr', \
       'forcats', \
-      'knitr' \
-      'rmarkdown'\
-    ), repos='https://cloud.r-project.org/')"
-    
-WORKDIR /project
+      'knitr', \
+      'rmarkdown' \
+    ), repos='https://cloud.r-project.org/')" 

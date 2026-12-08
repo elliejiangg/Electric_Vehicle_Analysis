@@ -360,7 +360,8 @@ display: none;
 <p>This dataset is from the State of Washington Open Data and shows the
 Battery Electric Vehicles and Plug in Hybrid Electric Vehicles that are
 registered in Washington State. Here is a glimpse of the first 10
-observations.</p>
+observations. Missing variables were removed and other data cleaning
+adjustments were made before analysis.</p>
 <pre class="r"><code>cat(paste(readLines(&quot;../output/glimpse.csv&quot;), collapse = &quot;\n&quot;))</code></pre>
 <pre><code>## &quot;City&quot;,&quot;Model.Year&quot;,&quot;Make&quot;,&quot;Model&quot;,&quot;Electric.Vehicle.Type&quot;,&quot;Electric.Range&quot;
 ## &quot;Yakima&quot;,2017,&quot;TESLA&quot;,&quot;MODEL S&quot;,&quot;Battery Electric Vehicle (BEV)&quot;,210

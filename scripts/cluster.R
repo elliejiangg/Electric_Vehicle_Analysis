@@ -64,3 +64,5 @@ p <- ggplot(pts, aes(PC1, PC2, color = cl)) +
         legend.position = "right")
 
 ggsave("output/cluster.png", p)
+
+install.packages("rmarkdown")

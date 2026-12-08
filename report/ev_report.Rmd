@@ -7,6 +7,7 @@ date: "2026-12-09"
 ## The Dataset
 This dataset is from the State of Washington Open Data and shows the Battery Electric Vehicles and Plug in Hybrid Electric Vehicles that are registered in Washington State. Here is a glimpse of the first 10 observations. Missing variables were removed and other data cleaning adjustments were made before analysis.
 
+
 ```{r}
 cat(paste(readLines("../output/glimpse.csv"), collapse = "\n"))
 ```
