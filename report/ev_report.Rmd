@@ -1,0 +1,43 @@
+---
+title: "ev_report"
+output: html_document
+date: "2026-12-09"
+---
+
+## The Dataset
+This dataset is from the State of Washington Open Data and shows the Battery Electric Vehicles and Plug in Hybrid Electric Vehicles that are registered in Washington State. Here is a glimpse of the first 10 observations. Missing variables were removed and other data cleaning adjustments were made before analysis.
+
+```{r}
+cat(paste(readLines("../output/glimpse.csv"), collapse = "\n"))
+```
+
+## Data Exploration
+```{r}
+knitr::include_graphics("../output/vehicle_by_year.png")
+```
+We can see that Electric vehicles have increased from 2011, with the most Registered vehicles in 2018. After that there is a decline and then a slight increase in 2026. Battery electric vehicles are seen to be more popular than plug in hybrids.
+
+```{r}
+knitr::include_graphics("../output/city_model.png")
+```
+The 6 largest cities in Washington all have Tesla Model Y ranked as their most popular vehicle. 
+
+## Ranking Popularity vs Range
+Next we want to rank the most popular registered vehicles and view their average eletric range to see if we can understand why some more popular car brands are being chosen over other. 
+
+To analyze the range correctly we will remove any rows with entries that have range 0 since it represents its range as not researched rather than acually 0 and the Make model Polestar was removed because 
+```{r}
+knitr::include_graphics("../output/pop_vs_range.png")
+```
+
+From the rank plot it looks like Tesla and Chevrolet are #1 and #2 for both popularity and range. Though the 3rd most popular EV is Ford with the lowest range, they mostly have plug in hybrids which is why their range is not as high. Same iwth Volva, Jeep, and Chrysler. Volkswagen is third for electric range and ranked low on popularity. This plot only has vehicles with researched range, cleaning was done to models with fewer numbers of registration and unresearched range to get the most accurate ranking of popularity and range.
+
+## Clustering
+
+```{r}
+knitr::include_graphics("../output/cluster.png")
+```
+The plot separates EV models along PC1, which is an electric and range axis, with plug in hybrids tightly bunched to the left and batter EVs on the right. PC2 is model year, so older/earlier EVs sit at the bottom away from the newer models above them. The split between high volume and lower volume BEVs is about how many vehicles a model has. 
+
+## Conclusion
+This analysis has shown how many EVs have been registered over the years, which makes and models are most popular in the largest cities of Washington, their popularity compared to their fuel range and how they compare to eachother in clusters. From the analysis we can gather that battery EVs are more popular than plug in hybrids and Tesla and Chevrolet are the 2 most popular brands with the best range.

@@ -1,0 +1,11 @@
+"City","Model.Year","Make","Model","Electric.Vehicle.Type","Electric.Range"
+"Yakima",2017,"TESLA","MODEL S","Battery Electric Vehicle (BEV)",210
+"Redmond",2020,"TESLA","MODEL S","Battery Electric Vehicle (BEV)",330
+"Yakima",2020,"TESLA","MODEL Y","Battery Electric Vehicle (BEV)",291
+"Seattle",2020,"TESLA","MODEL 3","Battery Electric Vehicle (BEV)",266
+"Yakima",2021,"PORSCHE","CAYENNE","Plug-in Hybrid Electric Vehicle (PHEV)",16
+"Renton",2020,"TESLA","MODEL 3","Battery Electric Vehicle (BEV)",266
+"Zillah",2018,"TESLA","MODEL X","Battery Electric Vehicle (BEV)",238
+"Poulsbo",2022,"VOLKSWAGEN","ID.4","Battery Electric Vehicle (BEV)",0
+"Kingston",2020,"NISSAN","LEAF","Battery Electric Vehicle (BEV)",215
+"Yelm",2023,"TESLA","MODEL 3","Battery Electric Vehicle (BEV)",0
