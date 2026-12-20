@@ -1,1 +1,1 @@
-This is my 611 Project about Electric Vehicles 
+This is my 611 Project about Electric Vehicles. The output folder has visualizations of comparisons between electric vehicle brands and performance. The report folder is a Quarto of the entire project.
