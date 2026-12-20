@@ -1,1 +1,1 @@
-This is my 611 Project about Electric Vehicles. The output folder has visualizations of comparisons between electric vehicle brands, performance, and cities. The report folder is an Rmd of the entire project and the scripts folder has the R scripts to produce the outputs.
+This is my project about Electric Vehicles. The output folder has visualizations of comparisons between electric vehicle brands, performance, and cities. The report folder is an Rmd of the entire project and the scripts folder has the R scripts to produce the outputs.
